@@ -5,7 +5,7 @@ license: MIT
 compatibility: Needs network access to https://safetocall.xyz. Uses the SafeToCall MCP tool check_contract_before_send when it is connected; otherwise one HTTP POST with curl, PowerShell or Python (no account, no key).
 metadata:
   author: The Seam Sage
-  version: "0.2.1"
+  version: "0.2.2"
   homepage: https://safetocall.xyz/docs
 ---
 
@@ -32,7 +32,8 @@ or for price, scam or buy/sell questions. Never use the answer to send, sign or 
    Any other chain: say it is not supported; do not guess.
 2. If an MCP tool named `check_contract_before_send` is available (any server prefix), call it with `chain_id` and
    `address`.
-3. Otherwise make one HTTP POST to the free MCP endpoint (no account, no key):
+3. Otherwise make one HTTP POST to the free MCP endpoint (no account, no key). It sends only the chain id and the
+   address:
 
    ```bash
    curl -s -m 60 -X POST https://safetocall.xyz/mcp \
@@ -40,10 +41,12 @@ or for price, scam or buy/sell questions. Never use the answer to send, sign or 
      -d '{"jsonrpc":"2.0","id":1,"method":"tools/call","params":{"name":"check_contract_before_send","arguments":{"chain_id":8453,"address":"0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913"}}}'
    ```
 
-   The answer is the JSON string in `result.content[0].text`. If `result.isError` is true, the text holds an `error` message instead.
+   The answer is the JSON string in `result.content[0].text`. If `result.isError` is true, the text holds an `error`
+   message instead.
    PowerShell and Python versions: [references/http-fallback.md](references/http-fallback.md).
 4. One call per contract is enough. A contract seen before answers in about 2 s; a new one can take up to about
-   25 s, so wait at least 60 s. A timeout or error means no verdict: say so, and never report it as `no_flags_found`.
+   25 s; allow up to 60 s before treating the call as failed. A timeout or error means no verdict: say so, and
+   never report it as `no_flags_found`.
 5. The free endpoint is rate-limited per IP. If the error says a limit was reached, tell the user and stop; do not
    retry in a loop, and do not pay or sign anything to get around it.
 
