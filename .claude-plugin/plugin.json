@@ -1,7 +1,7 @@
 {
   "name": "safetocall",
   "displayName": "SafeToCall",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Read-only check of an EVM contract before you send a transaction: recent upgrade, queued timelock change, who can change it. Not an audit; lists not_checked[].",
   "author": {
     "name": "The Seam Sage",
@@ -16,7 +16,8 @@
     "smart-contracts",
     "upgrades",
     "timelock",
-    "mcp"
+    "mcp",
+    "agent-skills"
   ],
   "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://safetocall.xyz/docs",

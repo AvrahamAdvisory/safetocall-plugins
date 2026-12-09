@@ -1,6 +1,6 @@
 {
   "name": "safetocall",
-  "description": "SafeToCall plugin for Claude Code: read-only contract change check (MCP tool + skill).",
+  "description": "SafeToCall for Claude Code: read-only contract change check (MCP tool + agent skill).",
   "owner": {
     "name": "The Seam Sage",
     "email": "hello@safetocall.xyz"
@@ -8,7 +8,7 @@
   "plugins": [
     {
       "name": "safetocall",
-      "source": "./plugins/safetocall",
+      "source": "./",
       "description": "Read-only check of an EVM contract before you send a transaction: recent upgrade, queued timelock change, who can change it. Not an audit; lists not_checked[]."
     }
   ]
