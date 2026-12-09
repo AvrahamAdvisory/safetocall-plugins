@@ -18,14 +18,9 @@
     "timelock",
     "mcp"
   ],
-  "icon": "./logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://safetocall.xyz/docs",
-  "supportUrl": "https://github.com/AvrahamAdvisory/safetocall-plugins/issues",
+  "supportUrl": "https://safetocall.xyz/support",
   "privacyPolicyUrl": "https://safetocall.xyz/privacy",
-  "termsOfServiceUrl": "https://safetocall.xyz/terms",
-  "network": {
-    "hosts": [
-      "safetocall.xyz"
-    ]
-  }
+  "termsOfServiceUrl": "https://safetocall.xyz/terms"
 }
