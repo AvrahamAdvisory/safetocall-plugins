@@ -5,7 +5,7 @@ license: MIT
 compatibility: Needs network access to https://safetocall.xyz. Uses the SafeToCall MCP tool check_contract_before_send when it is connected; otherwise one HTTP POST with curl, PowerShell or Python (no account, no key).
 metadata:
   author: The Seam Sage
-  version: "0.2.0"
+  version: "0.2.1"
   homepage: https://safetocall.xyz/docs
 ---
 

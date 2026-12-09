@@ -37,7 +37,8 @@ skills/check-before-send/references/         answer fields, HTTP fallback
 skills/check-before-send/agents/openai.yaml  Codex UI metadata + MCP dependency
 .claude-plugin/plugin.json, marketplace.json Claude Code plugin + marketplace (plugin root = repo root)
 .mcp.json                                    MCP server for Claude Code
-plugin.json, mcp.json, assets/               portable plugin (agent-plugins.org; Codex/ChatGPT)
+plugin.json, mcp.json, assets/               portable plugin (agent-plugins.org; Codex/ChatGPT/Copilot)
+.codex-plugin/plugin.json                    Codex legacy manifest (same content; the root plugin.json wins)
 .agents/plugins/marketplace.json             Codex marketplace
 gemini-extension.json                        Gemini CLI extension (bundles skills/)
 skills.sh.json                               skills CLI discovery path
