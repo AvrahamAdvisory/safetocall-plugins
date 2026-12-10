@@ -52,5 +52,19 @@ host contacted is `safetocall.xyz`. Releases are git tags `safetocall--vX.Y.Z`.
 `no_flags_found` = none of the checks that ran raised a flag, nothing more. Unknown facts are `null` with a reason
 in `unknowns[]`. The decision to send a transaction stays with the user.
 
+## Badge
+
+If your agent runs this check before it sends, swaps into or approves a contract, you can show it in your README:
+
+![checks contracts before sending: SafeToCall](assets/pre-send-check.svg)
+
+```markdown
+[![checks contracts before sending: SafeToCall](https://safetocall.xyz/badge/pre-send-check.svg)](https://safetocall.xyz/docs)
+```
+
+The badge describes what your agent does. It says nothing about any contract. A small working example:
+[safetocall-demo-agent](https://github.com/AvrahamAdvisory/safetocall-demo-agent) (refuses on `stop`, asks on
+`caution`, dry run only).
+
 Docs: https://safetocall.xyz/docs - Support: https://safetocall.xyz/support - Security reports: privately via the
 Security tab of this repo (see [SECURITY.md](SECURITY.md)).
