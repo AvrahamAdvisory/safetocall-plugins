@@ -1,6 +1,8 @@
-# safetocall-plugins
+# <img src="https://safetocall.xyz/logo.png" alt="SafeToCall logo" width="32" height="32"> safetocall-plugins
 
-SafeToCall agent skill and plugin, in one repo, for Claude Code, Codex, Gemini CLI, GitHub Copilot, Cursor/Grok
+Part of [SafeToCall](https://safetocall.xyz): check the contract before your agent sends. Read-only; not an audit.
+
+[SafeToCall](https://safetocall.xyz) agent skill and plugin, in one repo, for Claude Code, Codex, Gemini CLI, GitHub Copilot, Cursor/Grok
 Build and other agents that read [Agent Skills](https://agentskills.io).
 
 The skill `check-before-send` runs a read-only check of one EVM contract before you send a transaction to it:
