@@ -1,0 +1,30 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "safetocall",
+  "displayName": "SafeToCall",
+  "version": "0.2.2",
+  "description": "Read-only check of an EVM contract before you send a transaction: recent upgrade, queued timelock change, who can change it. Not an audit; lists not_checked[].",
+  "author": {
+    "name": "The Seam Sage",
+    "email": "hello@safetocall.xyz",
+    "url": "https://safetocall.xyz"
+  },
+  "homepage": "https://safetocall.xyz/docs",
+  "repository": "https://github.com/AvrahamAdvisory/safetocall-plugins",
+  "license": "MIT",
+  "keywords": [
+    "smart-contracts",
+    "evm",
+    "upgrades",
+    "timelock",
+    "proxy",
+    "contract-admin",
+    "pre-transaction"
+  ],
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Was USDC on Base (0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913) upgraded recently, and who can change it?",
+    "Check 0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D on Ethereum for recent upgrades and queued changes.",
+    "Who can change the OP token contract on Optimism (0x4200000000000000000000000000000000000042)?"
+  ]
+}
