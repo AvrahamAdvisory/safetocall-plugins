@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "safetocall-diff-review",
+  "version": "0.1.0",
+  "description": "Review the EVM contract addresses a branch adds before it is merged: collect them from the git diff, work out each chain, check each with the read-only SafeToCall MCP tool, and report one table with the rows that need a human look. Not an audit.",
+  "author": {
+    "name": "The Seam Sage",
+    "email": "hello@safetocall.xyz",
+    "url": "https://safetocall.xyz"
+  },
+  "homepage": "https://github.com/AvrahamAdvisory/safetocall-plugins/tree/main/plugins/safetocall-diff-review",
+  "repository": "https://github.com/AvrahamAdvisory/safetocall-plugins",
+  "license": "MIT",
+  "keywords": [
+    "code-review",
+    "pull-requests",
+    "evm",
+    "smart-contracts",
+    "mcp"
+  ]
+}
