@@ -65,8 +65,10 @@ Supported chains: 1 Ethereum, 8453 Base, 42161 Arbitrum One, 10 Optimism, 137 Po
 - `unknowns[]` lists facts that could not be determined, with the reason. Unknown is not the same as "no".
 - `not_checked[]` is always present and never empty: what this answer did not check.
 - `signature` (EIP-191) is added last. Anyone can check it with `POST https://safetocall.xyz/v1/verify` (the whole
-  answer; also detects an edited body) or `GET /v1/verify?message=...&signature=...`; the service address is at
-  `GET /v1/signer`.
+  answer; also detects an edited body); the service address is at `GET /v1/signer`.
+- Before acting on an answer, look at `signed_at` in `signature.message`: use an answer that was signed at most 10 minutes
+  ago, for the chain and address you asked about. An older, changed or unsigned answer is no answer: ask again. A `stop` counts
+  in any case.
 
 ## Reporting it to the user
 
