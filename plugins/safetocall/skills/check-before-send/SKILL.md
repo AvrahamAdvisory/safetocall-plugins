@@ -5,7 +5,7 @@ license: MIT
 compatibility: Needs network access to https://safetocall.xyz, or the SafeToCall MCP tool check_contract_before_send.
 metadata:
   author: The Seam Sage
-  version: "0.1.0"
+  version: "0.1.1"
   homepage: https://safetocall.xyz/docs
 ---
 
@@ -15,7 +15,7 @@ SafeToCall answers three questions about one EVM contract: did its code change r
 against it (timelock) and when can it execute, and who can change it. It is read-only and it does not send,
 sign or approve anything. It is not an audit and not a scam/phishing scanner.
 
-Supported chains: 1 Ethereum, 8453 Base, 42161 Arbitrum One, 10 Optimism, 137 Polygon, 56 BSC.
+Supported chains: 1 Ethereum, 8453 Base, 42161 Arbitrum One, 10 Optimism, 137 Polygon, 56 BSC, 4663 Robinhood Chain.
 
 ## When to use
 
